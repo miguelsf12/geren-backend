@@ -24,3 +24,5 @@ const UserSchema = new Schema({
   },
   status: String,
 });
+
+module.exports = UserSchema;

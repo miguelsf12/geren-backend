@@ -5,8 +5,6 @@
   "scripts": {
     "dev": "nodemon ./src/app.js localhost 3000",
     "start": "node ./src/app.js",
-    "test": "jest --colors --noStackTrace --passWithNoTests --runInBand",
-    "test:unit": "npm test -- --watch -c ",
     "format": "prettier --write ."
   },
   "keywords": [],
@@ -25,7 +23,6 @@
   },
   "devDependencies": {
     "eslint-config-prettier": "^10.1.8",
-    "jest": "^30.2.0",
     "prettier": "3.7.1"
   }
 }

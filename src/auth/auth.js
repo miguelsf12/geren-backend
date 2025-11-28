@@ -1,10 +1,10 @@
-class Auth {
-  constructor(full_name, email, password_hash, phone, status) {
-    this.full_name;
+export default class Auth {
+  constructor(clinic_name, cnpj, email, password, phone) {
+    this.clinic_name;
+    this.cnpj;
     this.email;
-    this.password_hash;
+    this.password;
     this.phone;
-    this.status;
   }
 
   async register(user) {}
