@@ -1,5 +1,4 @@
-// getting-started.js
-const mongoose = require("mongoose");
+import mongoose from "mongoose";
 
 const url = process.env.MONGO_URL;
 
@@ -10,4 +9,4 @@ async function main() {
 
 main().catch((err) => console.log(err));
 
-module.exports = mongoose;
+export default mongoose;

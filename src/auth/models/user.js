@@ -1,7 +1,6 @@
-import mongoose from "mongoose";
-const { Schema } = mongoose;
+import mongoose from "../../db/connect";
 
-const UserSchema = new Schema({
+const userSchema = new mongoose.Schema({
   clinic_name: {
     type: String,
     required: true,
@@ -25,4 +24,6 @@ const UserSchema = new Schema({
   status: String,
 });
 
-module.exports = UserSchema;
+const user = mongoose.model("users", userSchema);
+
+export default userSchema;

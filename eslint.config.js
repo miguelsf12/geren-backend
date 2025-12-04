@@ -1,25 +1,20 @@
-// import { defineConfig } from "eslint/config";
+import js from "@eslint/js";
+import globals, { node } from "globals";
+import { defineConfig } from "eslint/config";
 
-// export default defineConfig([
-//   {
-//     files: ["**/*.js", "**/*.cjs", "**/*.mjs"],
-//     rules: {
-//       "prefer-const": "warn",
-//       "no-constant-binary-expression": "error",
-//     },
-//     extends: ["some-other-config-you-use", "prettier"],
-//   },
-// ]);
-
-import someConfig from "some-other-config-you-use";
-import eslintConfigPrettier from "eslint-config-prettier/flat";
-
-export default [
-  someConfig,
+export default defineConfig([
   {
     rules: {
-      indent: "error",
+      indent: ["error", 2],
+      "no-unused-vars": "off",
     },
+
+    env: {
+      node: true,
+    },
+    files: ["**/*.{js,mjs,cjs}"],
+    plugins: { js },
+    extends: ["js/recommended"],
+    languageOptions: { globals: globals.browser },
   },
-  eslintConfigPrettier,
-];
+]);
